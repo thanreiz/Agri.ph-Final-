@@ -173,3 +173,4 @@ cython_debug/
 
 # OS X
 .DS_Store
+.superpowers/
