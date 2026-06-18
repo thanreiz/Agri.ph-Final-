@@ -421,5 +421,4 @@ After changing the application:
 
 ## Author
 
-Built by [Ethan Dreiz Baltazar](https://github.com/thanreiz) for the Bountiful
-Harvest Hackathon hosted by the Association of Computer Science Students UPLB.
+Built by [Ethan Dreiz Baltazar](https://www.linkedin.com/in/thanreiz/), Drew Clarence Basadre, Rica Diaz, Voss Jameson Bitong for the Bountiful Harvest Hackathon hosted by the Association of Computer Science Students UPLB.
